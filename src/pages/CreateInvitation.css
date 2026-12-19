@@ -1,0 +1,456 @@
+
+.editor-page {
+  min-height: 100vh;
+  background: #fffaf4;
+}
+
+.editor-header {
+  height: 75px;
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fffdf9;
+  border-bottom: 1px solid #eee4d8;
+}
+
+.editor-back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #725c60;
+  font-size: 13px;
+}
+
+.editor-logo {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #641f32;
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.editor-logo span {
+  color: #b58a4c;
+}
+
+.editor-preview-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 17px;
+  background: #641f32;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.editor-layout {
+  display: grid;
+  grid-template-columns: 410px 1fr;
+  min-height: calc(100vh - 75px);
+}
+
+.editor-form {
+  padding: 45px 35px;
+  background: #fffdf9;
+  border-right: 1px solid #eee4d8;
+}
+
+.editor-eyebrow {
+  color: #a47738;
+  font-size: 10px;
+  letter-spacing: 1.8px;
+  font-weight: 700;
+}
+
+.editor-form h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  color: #461c2a;
+  font-weight: 500;
+  margin: 14px 0 8px;
+}
+
+.editor-form > p {
+  color: #927f79;
+  font-size: 13px;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #641f32;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 13px 14px;
+  background: #fffaf4;
+  border: 1px solid #e8d9c9;
+  border-radius: 5px;
+  outline: none;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  color: #461c2a;
+  transition: border 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #b58a4c;
+}
+
+.form-group textarea {
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.editor-form .editor-note {
+  margin: 15px 0 0;
+  color: #a47738;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.editor-preview {
+  padding: 40px;
+  background: #f5eee5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.preview-heading {
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.preview-heading span:first-child {
+  color: #a47738;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+}
+
+.preview-heading h2 {
+  margin-top: 6px;
+  color: #461c2a;
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.preview-status {
+  color: #64845b;
+  font-size: 11px;
+}
+
+.live-invitation {
+  width: 100%;
+  max-width: 410px;
+  min-height: 530px;
+  padding: 25px;
+  box-shadow: 0 15px 50px #351b241a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.live-invitation-border {
+  position: relative;
+  width: 100%;
+  min-height: 480px;
+  padding: 35px 20px;
+  border: 1px solid currentColor;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.live-invitation.floral .live-invitation-border {
+  border-radius: 45% 45% 0 0;
+}
+
+.live-invitation.luxury .live-invitation-border,
+.live-invitation.royal .live-invitation-border {
+  border-width: 3px;
+}
+
+.live-invitation-border > small {
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+.live-flower {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.live-flower.bottom {
+  position: absolute;
+  bottom: 5px;
+  margin: 0;
+  transform: rotate(180deg);
+}
+
+.live-divider {
+  font-size: 22px;
+  margin: 18px 0;
+}
+
+.live-invitation-border h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 35px;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.live-message {
+  max-width: 280px;
+  margin: 17px 0;
+  font-family: 'Playfair Display', serif;
+  font-size: 12px;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.live-invitation-border h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 29px;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.live-invitation-border h2 span {
+  font-style: italic;
+}
+
+.live-invitation-border h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.live-venue {
+  margin-top: 10px;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.editor-not-found {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  background: #fffaf4;
+  color: #641f32;
+}
+
+@media (max-width: 900px) {
+  .editor-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .editor-form {
+    border-right: none;
+    border-bottom: 1px solid #eee4d8;
+  }
+}
+
+@media (max-width: 550px) {
+  .editor-header {
+    padding: 0 4%;
+  }
+
+  .editor-logo {
+    font-size: 17px;
+  }
+
+  .editor-back {
+    font-size: 11px;
+  }
+
+  .editor-preview-btn {
+    padding: 10px;
+    font-size: 10px;
+  }
+
+  .editor-form {
+    padding: 30px 22px;
+  }
+
+  .editor-preview {
+    padding: 25px 15px;
+  }
+
+  .live-invitation {
+    padding: 15px;
+  }
+}
+
+
+.add-function-btn {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 20px;
+  border: 1px dashed #b58a4c;
+  border-radius: 5px;
+  background: #fffaf4;
+  color: #641f32;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.add-function-btn:hover {
+  background: #f5e9dc;
+}
+
+.function-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.function-card .function-name-input {
+  flex: 1;
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #a47738;
+}
+
+.remove-function-btn {
+  padding: 7px 10px;
+  border: 1px solid #e7c8c8;
+  background: white;
+  color: #a33b45;
+  border-radius: 4px;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.remove-function-btn:hover {
+  background: #fff0f0;
+}
+
+
+/* FIX: WEDDING FUNCTION EDITOR */
+
+.editor-form .function-card {
+  display: block;
+  padding: 20px;
+  margin: 15px 0;
+  background: #fffaf4;
+  border: 1px solid #eee4d8;
+  border-radius: 8px;
+}
+
+.editor-form .function-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.editor-form .function-card .function-name-input {
+  flex: 1;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #e8d9c9;
+  border-radius: 4px;
+  font-family: 'Playfair Display', serif;
+  font-size: 17px;
+  color: #a47738;
+  background: white;
+}
+
+.editor-form .function-card label {
+  display: block;
+  margin: 12px 0 7px;
+  color: #641f32;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.editor-form .function-card input:not(.function-name-input) {
+  display: block;
+  width: 100%;
+  padding: 11px;
+  margin-bottom: 10px;
+  border: 1px solid #e8d9c9;
+  border-radius: 4px;
+  background: white;
+  color: #461c2a;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+}
+
+.editor-form .function-card input:focus {
+  outline: none;
+  border-color: #b58a4c;
+}
+
+.editor-form .remove-function-btn {
+  flex-shrink: 0;
+  padding: 8px 12px;
+  border: 1px solid #e7c8c8;
+  border-radius: 4px;
+  background: white;
+  color: #a33b45;
+  font-size: 11px;
+}
+
+.editor-preview .preview-functions {
+  width: 100%;
+  max-width: 410px;
+  margin: 35px auto;
+  padding: 25px;
+  background: #fffdf9;
+  border: 1px solid #eee4d8;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px #351b2410;
+}
+
+.preview-functions .preview-function-item {
+  padding: 15px 0;
+  border-bottom: 1px solid #eee4d8;
+}
+
+.preview-functions .preview-function-item h3 {
+  color: #641f32;
+  font-family: 'Playfair Display', serif;
+  font-size: 17px;
+  margin-bottom: 7px;
+}
+
+.preview-functions .preview-function-item p {
+  color: #927f79;
+  font-size: 12px;
+  line-height: 1.7;
+}

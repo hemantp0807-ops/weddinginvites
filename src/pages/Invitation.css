@@ -1,0 +1,25 @@
+.viewer { position: fixed; inset: 0; z-index: 100; text-align: center; }
+.viewer-scroll { height: 100%; overflow-y: auto; }
+.opener { height: 100%; display: grid; place-items: center; padding: 24px; }
+.opener h1, .sheet h1, .sheet h2, .sheet h3 { font-family: 'Playfair Display', serif; font-weight: 500; }
+.opener button, .viewer-controls button { border: 1px solid currentColor; border-radius: 30px; padding: 11px 20px; background: #fffaf4; color: #641f32; }
+.opener button { margin-top: 28px; }
+.sheet { max-width: 480px; margin: 0 auto; padding: 0 28px; overflow-wrap: anywhere; }
+.sheet section { min-height: 55vh; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 14px; border-bottom: 1px solid; }
+.sheet section.sheet-cover { min-height: 100vh; }
+.sheet h1 { font-size: 3.2rem; line-height: 1.15; }
+.sheet h1 span { display: block; font-size: 2rem; }
+.sheet h3 { font-size: 2.2rem; }
+.sheet section.sheet-end { border: 0; padding-bottom: 80px; }
+.sheet a { color: inherit; text-decoration: underline; }
+.viewer-controls { position: absolute; bottom: 16px; left: 0; right: 0; display: flex; justify-content: center; gap: 8px; z-index: 2; }
+.petals { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.petals i { position: absolute; top: -20px; width: 10px; height: 15px; border-radius: 80% 0; background: #e98aa0; opacity: .7; animation: fall linear infinite; }
+@keyframes fall { to { transform: translate(60px, 105vh) rotate(540deg); } }
+@media (prefers-reduced-motion: reduce) { .petals { display: none; } }
+.viewer-status { padding: 40px; text-align: center; }
+.photo-stage { position: fixed; left: -10000px; top: 0; width: 480px; text-align: center; }
+.photo-stage .sheet section, .photo-stage .sheet section.sheet-cover { min-height: 0; padding: 48px 0; }
+.share-panel { display: flex; flex-direction: column; gap: 10px; margin: 24px 0; }
+.share-panel button, .share-panel a { padding: 12px; border: 1px solid #641f32; border-radius: 6px; background: #fff; color: #641f32; text-align: center; }
+.share-panel input { width: 100%; padding: 10px; }
